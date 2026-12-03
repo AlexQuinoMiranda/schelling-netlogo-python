@@ -955,4 +955,18 @@ end]]></code>
     </shape>
   </linkShapes>
   <previewCommands>setup repeat 75 [ go ]</previewCommands>
+  <experiments>
+    <experiment name="barrido_schelling" repetitions="30" sequentialRunOrder="true" runMetricsEveryStep="false" timeLimit="500">
+      <setup>preparar</setup>
+      <go>avanzar</go>
+      <exitCondition>porcentaje_felices = 100</exitCondition>
+      <metrics>
+        <metric>similitud_promedio</metric>
+        <metric>ticks</metric>
+      </metrics>
+      <constants>
+        <steppedValueSet variable="umbral_similitud" first="10" step="10" last="80"></steppedValueSet>
+      </constants>
+    </experiment>
+  </experiments>
 </model>
